@@ -37,7 +37,7 @@ A curated list of tools, frameworks, and resources for building with Large Langu
 | [GGUF](https://github.com/ggml-org/ggml) | CPU-friendly format | Local deployment |
 | TurboQuant (Google) | Extreme 2-bit compression | Coming soon |
 
-**Related:** [Google's TurboQuant can compress models 16x](https://dev.to/0012303/googles-turboquant-can-compress-ai-models-16x-with-almost-no-quality-loss-5ap1)
+**Related:** [Google's TurboQuant can compress models 16x](https://github.com/spinov001-art/awesome-llm-tools)
 
 ## RAG & Vector Databases
 
@@ -102,7 +102,7 @@ A curated list of tools, frameworks, and resources for building with Large Langu
 | Quantization | 50-75% | Medium |
 | Batch processing | 30-40% | Low |
 
-**Related:** [The Real Cost of Running an LLM in Production](https://dev.to/0012303/the-real-cost-of-running-an-llm-in-production-i-did-the-math-416k)
+**Related:** [The Real Cost of Running an LLM in Production](https://github.com/spinov001-art/awesome-llm-tools)
 
 ## Testing
 
@@ -124,7 +124,7 @@ Know a tool that's missing? Open an issue or PR!
 - [Free API Directory](https://github.com/spinov001-art/free-api-directory) — 100+ free APIs
 - [Python HTTP Benchmark](https://github.com/spinov001-art/python-http-benchmark) — HTTP client comparison
 - [Web Scraping Cheatsheet](https://github.com/spinov001-art/web-scraping-cheatsheet)
-- [Dev.to Articles (480+)](https://dev.to/0012303)
+- [All Projects on GitHub](https://github.com/spinov001-art)
 
 ## License
 

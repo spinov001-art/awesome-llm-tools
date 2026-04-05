@@ -2,6 +2,10 @@
 
 A curated list of tools, frameworks, and resources for building with Large Language Models. Focus on **practical, production-ready tools** — not research papers.
 
+> 🚀 **Need custom LLM integration or AI solutions?** Get a production-grade tool in 48 hours — $250 flat rate. [Get a free quote →](mailto:spinov001@gmail.com) | [Browse 78+ scrapers →](https://apify.com/knotless_cadence)
+
+---
+
 ## Contents
 
 - [Inference](#inference)
@@ -137,7 +141,7 @@ MIT
 
 I build production-grade scrapers and AI data pipelines. 78+ tools on [Apify Store](https://apify.com/knotless_cadence).
 
-📧 **[spinov001@gmail.com](mailto:spinov001@gmail.com)** — describe your data need, get a **free quote within 2 hours**.
+📧 **[spinov001@gmail.com](mailto:spinov001@gmail.com)** — $250 flat rate, 48h delivery. Describe your data need, get a **free quote within 2 hours**.
 
 ---
 

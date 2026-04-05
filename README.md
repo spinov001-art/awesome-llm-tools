@@ -38,6 +38,7 @@ A curated list of tools, frameworks, and resources for building with Large Langu
 | TurboQuant (Google) | Extreme 2-bit compression | Coming soon |
 
 **Related:** [Google's TurboQuant can compress models 16x](https://github.com/spinov001-art)
+**Related:** [Google's TurboQuant can compress models 16x](https://github.com/spinov001-art/awesome-llm-tools)
 
 ## RAG & Vector Databases
 
@@ -103,6 +104,7 @@ A curated list of tools, frameworks, and resources for building with Large Langu
 | Batch processing | 30-40% | Low |
 
 **Related:** [The Real Cost of Running an LLM in Production](https://github.com/spinov001-art)
+**Related:** [The Real Cost of Running an LLM in Production](https://github.com/spinov001-art/awesome-llm-tools)
 
 ## Testing
 
@@ -125,6 +127,7 @@ Know a tool that's missing? Open an issue or PR!
 - [Python HTTP Benchmark](https://github.com/spinov001-art/python-http-benchmark) — HTTP client comparison
 - [Web Scraping Cheatsheet](https://github.com/spinov001-art/web-scraping-cheatsheet)
 - [Portfolio](https://github.com/spinov001-art)
+- [All Projects on GitHub](https://github.com/spinov001-art)
 
 ## License
 

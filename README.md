@@ -72,6 +72,7 @@ A curated list of tools, frameworks, and resources for building with Large Langu
 |------|-------|
 | [Langfuse](https://langfuse.com) | LLM observability & analytics |
 | [Helicone](https://helicone.ai) | LLM proxy with logging |
+| [agenttrace](https://github.com/luoyuctl/agenttrace) | Local AI coding-agent session cost, latency, and failure inspection |
 | [Portkey](https://portkey.ai) | AI gateway + observability |
 | [Weights & Biases](https://wandb.ai) | ML experiment tracking |
 | [Honeybadger](https://honeybadger.io) | Error monitoring (works with LLM apps) |

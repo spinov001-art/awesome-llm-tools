@@ -75,6 +75,8 @@ A curated list of tools, frameworks, and resources for building with Large Langu
 | [Portkey](https://portkey.ai) | AI gateway + observability |
 | [Weights & Biases](https://wandb.ai) | ML experiment tracking |
 | [Honeybadger](https://honeybadger.io) | Error monitoring (works with LLM apps) |
+| [traceAI](https://github.com/future-agi/traceAI) | OpenTelemetry-native tracing for LLM and agent apps with 50+ framework integrations |
+| [ai-evaluation](https://github.com/future-agi/ai-evaluation) | LLM evaluation framework with 50+ metrics, LLM-as-Judge, and guardrail scanners (jailbreak, PII, injection) |
 
 ## Fine-Tuning
 

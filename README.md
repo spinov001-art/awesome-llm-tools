@@ -29,6 +29,7 @@ A curated list of tools, frameworks, and resources for building with Large Langu
 | [Ollama](https://ollama.ai) | Run LLMs locally with one command | Go |
 | [TGI](https://github.com/huggingface/text-generation-inference) | HuggingFace inference server | Rust |
 | [LiteLLM](https://github.com/BerriAI/litellm) | Unified API for 100+ LLM providers | Python |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | Self-hosted OpenAI- and Anthropic-compatible AI API gateway | Go |
 | [SGLang](https://github.com/sgl-project/sglang) | Fast structured generation | Python |
 
 ## Quantization
